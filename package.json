@@ -1,5 +1,5 @@
 {
-  "name": "fetch-browser",
+  "name": "@iflow-mcp/fetch-browser",
   "version": "0.1.0",
   "description": "Fetch Browser - An MCP server that acts as a browser, fetching web content and Google search results in multiple formats (HTML, JSON, Markdown, Text)",
   "author": {
@@ -10,7 +10,7 @@
       "bluesky": "https://bsky.app/profile/sethrose.dev"
     }
   },
-  "private": true,
+
   "type": "module",
   "bin": {
     "fetch-browser": "./build/index.js"
